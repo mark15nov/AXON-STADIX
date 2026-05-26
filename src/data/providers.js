@@ -1,0 +1,122 @@
+export const initialProviders = [
+  {
+    id: 'P-001',
+    name: 'Naro Kitchen',
+    type: 'Gastronomía',
+    contact: 'Chef Andrés Naro',
+    phone: '+52 55 1145 8821',
+    email: 'andres@naro.mx',
+    rating: 4.9,
+    services: ['gas-naro-masterclass', 'biz-banquetes'],
+    status: 'active',
+    contractEnd: '2026-12-31'
+  },
+  {
+    id: 'P-002',
+    name: 'El Maestro Asador',
+    type: 'Gastronomía',
+    contact: 'Roberto Lemus',
+    phone: '+52 55 2244 1100',
+    email: 'roberto@maestroasador.mx',
+    rating: 4.8,
+    services: ['gas-tailgate'],
+    status: 'active',
+    contractEnd: '2026-09-30'
+  },
+  {
+    id: 'P-003',
+    name: 'Spa Atelier MX',
+    type: 'Wellness',
+    contact: 'Mónica del Valle',
+    phone: '+52 55 3398 7745',
+    email: 'monica@spaatelier.mx',
+    rating: 5.0,
+    services: ['well-spa', 'well-yoga'],
+    status: 'active',
+    contractEnd: '2027-01-15'
+  },
+  {
+    id: 'P-004',
+    name: 'Kaivo Productions',
+    type: 'Producción',
+    contact: 'Diego Kaivo',
+    phone: '+52 55 8800 1212',
+    email: 'diego@kaivo.com',
+    rating: 4.95,
+    services: ['biz-360', 'biz-av', 'biz-memoria'],
+    status: 'active',
+    contractEnd: '2028-06-30'
+  },
+  {
+    id: 'P-005',
+    name: 'Mercato Privado',
+    type: 'Concierge',
+    contact: 'Lucía Bermúdez',
+    phone: '+52 55 6612 9043',
+    email: 'lucia@mercatoprivado.mx',
+    rating: 4.7,
+    services: ['conc-fridge'],
+    status: 'active',
+    contractEnd: '2026-12-01'
+  },
+  {
+    id: 'P-006',
+    name: 'Atelier Bloom',
+    type: 'Celebraciones',
+    contact: 'Renata Sosa',
+    phone: '+52 55 7711 2298',
+    email: 'renata@bloom.mx',
+    rating: 4.85,
+    services: ['conc-boutique'],
+    status: 'active',
+    contractEnd: '2026-11-15'
+  },
+  {
+    id: 'P-007',
+    name: 'Mixólogo Vega',
+    type: 'Mixología',
+    contact: 'Tomás Vega',
+    phone: '+52 55 9988 4471',
+    email: 'tomas@vegamix.com',
+    rating: 5.0,
+    services: ['gas-secret-room'],
+    status: 'active',
+    contractEnd: '2027-03-31'
+  },
+  {
+    id: 'P-008',
+    name: 'Polanco Reservas VIP',
+    type: 'Concierge',
+    contact: 'Iván Cárdenas',
+    phone: '+52 55 4422 1077',
+    email: 'ivan@polancovip.mx',
+    rating: 4.6,
+    services: ['tour-polanco'],
+    status: 'review',
+    contractEnd: '2026-08-30'
+  },
+  {
+    id: 'P-009',
+    name: 'Vinícola Ruta Norte',
+    type: 'Tours',
+    contact: 'Helena Mora',
+    phone: '+52 646 558 9012',
+    email: 'helena@rutanorte.mx',
+    rating: 4.75,
+    services: ['tour-wine'],
+    status: 'active',
+    contractEnd: '2027-02-28'
+  },
+  {
+    id: 'P-010',
+    name: 'Lavandería Lumière',
+    type: 'Concierge',
+    contact: 'Margarita Solís',
+    phone: '+52 55 1500 8822',
+    email: 'm.solis@lumiere.mx',
+    rating: 4.65,
+    services: ['conc-laundry'],
+    status: 'active',
+    contractEnd: '2026-12-31'
+  }
+];
